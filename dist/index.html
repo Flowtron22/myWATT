@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071612">
+  <meta name="theme-color" content="#071b4c">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="./mywatt-180.png">
+  <meta name="apple-mobile-web-app-title" content="myWATT???">
   <meta name="description" content="Plan your household electricity use, compare Malaysian Domestic General and Time-of-Use rates, and estimate your monthly bill.">
   <link rel="canonical" href="https://my-watt.vercel.app/">
   <meta property="og:type" content="website">
@@ -31,7 +34,7 @@
       </a>
       <div class="tariff-stamp" id="tariffStamp">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span id="tariffStampText">Peninsular Malaysia · Oct 2026 rules</span>
+        <span id="tariffStampText">Peninsular Malaysia · Dec 2026 rules</span>
       </div>
       <button class="ghost-button" id="resetButton" type="button">Reset house</button>
     </header>
@@ -190,17 +193,17 @@
         </section>
 
         <section class="fuel-lab" aria-labelledby="fuelTitle">
-          <div class="section-title"><div><p class="eyebrow">FUEL PRICE LAB</p><h2 id="fuelTitle">Test the AFA effect</h2></div><span class="live-chip">OCT ACTUAL</span></div>
+          <div class="section-title"><div><p class="eyebrow">FUEL PRICE LAB</p><h2 id="fuelTitle">Test the AFA effect</h2></div><span class="live-chip">DEC ACTUAL</span></div>
           <div class="afa-control">
-            <div><label for="afaSlider">AFA rate</label><strong id="afaValue">+3.61 sen/kWh</strong></div>
-            <input id="afaSlider" type="range" min="-10" max="10" step="0.01" value="3.61">
-            <div class="range-labels"><span>−10 rebate</span><button id="afaReset" type="button">Reset to Oct</button><span>+10 surcharge</span></div>
+            <div><label for="afaSlider">AFA rate</label><strong id="afaValue">+3.79 sen/kWh</strong></div>
+            <input id="afaSlider" type="range" min="-10" max="10" step="0.01" value="3.79">
+            <div class="range-labels"><span>−10 rebate</span><button id="afaReset" type="button">Reset to Dec</button><span>+10 surcharge</span></div>
           </div>
           <div class="fuel-grid">
-            <a href="https://paultan.org/2026/10/01/tnb-bill-afa-rate-october-2026-set-at-3-61-sen-kwh/" target="_blank" rel="noreferrer"><span>Malaysia Tier 2 gas</span><b>RM58.92</b><small>/MMBtu · Oct AFA input</small></a>
-            <a href="https://lnginsights.com/" target="_blank" rel="noreferrer"><span>Asia spot LNG (JKM)</span><b>US$26.26</b><small>/MMBtu · 6 Oct 2026</small></a>
-            <a href="https://paultan.org/2026/10/01/tnb-bill-afa-rate-october-2026-set-at-3-61-sen-kwh/" target="_blank" rel="noreferrer"><span>Coal</span><b>US$123.76</b><small>/tonne · Oct input</small></a>
-            <a href="https://paultan.org/2026/10/01/tnb-bill-afa-rate-october-2026-set-at-3-61-sen-kwh/" target="_blank" rel="noreferrer"><span>RM / US$</span><b>4.0834</b><small>Oct AFA input</small></a>
+            <a href="https://paultan.org/2026/12/02/tnb-bill-afa-rate-december-2026-set-at-3-79-sen-kwh/" target="_blank" rel="noreferrer"><span>Malaysia Tier 2 gas</span><b>RM77.53</b><small>/MMBtu · Dec AFA input</small></a>
+            <a href="https://lngpriceindex.com/lng-price-today" target="_blank" rel="noreferrer"><span>Asia LNG (JKM)</span><b>US$23.56</b><small>/MMBtu · 7 Dec 2026 estimate</small></a>
+            <a href="https://paultan.org/2026/12/02/tnb-bill-afa-rate-december-2026-set-at-3-79-sen-kwh/" target="_blank" rel="noreferrer"><span>Coal</span><b>US$143.93</b><small>/tonne · Dec AFA input</small></a>
+            <a href="https://paultan.org/2026/12/02/tnb-bill-afa-rate-december-2026-set-at-3-79-sen-kwh/" target="_blank" rel="noreferrer"><span>RM / US$</span><b>4.0791</b><small>Dec AFA input</small></a>
           </div>
           <p class="fuel-disclaimer">AFA is officially calculated from the full generation mix, PPAs, fuel costs and foreign exchange—not from one gas benchmark. The slider is a what-if tool.</p>
         </section>
@@ -213,6 +216,7 @@
 
         <footer>
           <p>Educational estimate for a normal monthly billing cycle in Peninsular Malaysia. Not an official TNB bill.</p>
+          <p><a href="https://www.st.gov.my/AFA" target="_blank" rel="noreferrer">Official monthly AFA</a></p>
           <div><a href="https://myenergystats.st.gov.my/documents/d/guest/tariff-tnb-pdf-1" target="_blank" rel="noreferrer">Official tariff</a><a href="https://www.mytnb.com.my/tariff/index.html" target="_blank" rel="noreferrer">Official ToU periods</a><a href="https://www.mof.gov.my/portal/en/news/press-citations/electricity-bill-protection-for-domestic-users-expanded-to-800-kwh-pm-anwar" target="_blank" rel="noreferrer">800 kWh protection</a><a href="https://www.melp.my/sites/default/files/2025-09/Tariff-Literacy.pdf" target="_blank" rel="noreferrer">Efficiency rates</a></div>
         </footer>
       </aside>

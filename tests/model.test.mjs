@@ -16,9 +16,10 @@ const appliance = (overrides = {}) => ({ id:'test', watts:1000, hours:1, qty:1, 
 const bill = (kwh, useTou = false, split = { peakKwh:0, offpeakKwh:kwh }, afaRate = tariffConfig.afa.rateSenPerKwh) => calculateBill({ kwh, useTou, split, afaRate });
 
 test('zero usage produces a zero bill', () => assert.equal(bill(0).total, 0));
-test('October 2026 AFA is configured at +3.61 sen/kWh', () => {
-  assert.equal(tariffConfig.afa.period, 'Oct 2026');
-  assert.equal(tariffConfig.afa.rateSenPerKwh, 3.61);
+test('December 2026 AFA is waived at 800 kWh and charged on all usage above it', () => {
+  assert.equal(tariffConfig.afa.period, 'Dec 2026');
+  assert.equal(bill(800).afa, 0);
+  assert.equal(bill(1000).afa.toFixed(2), '37.90');
 });
 test('protection changes only above 800 kWh', () => {
   assert.equal(bill(800).protectedUser, true);

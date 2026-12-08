@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "myWATT??? — Malaysian Electricity Planner",
+  "short_name": "myWATT???",
+  "description": "Plan household electricity use and estimate your Malaysian electricity bill.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#071b4c",
+  "background_color": "#071b4c",
+  "icons": [
+    { "src": "./mywatt-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./mywatt-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

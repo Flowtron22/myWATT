@@ -1,8 +1,14 @@
 # myWATT??? updates
 
-Last updated: 7 October 2026
+Last updated: 8 December 2026
 
 Repository: https://github.com/Flowtron22/myWATT
+
+## December 2026
+
+- Set December’s AFA to +3.79 sen/kWh and refresh the fuel reference cards.
+- Apply the temporary protection for eligible households using up to 800 kWh through 31 December 2026.
+- Support home-screen installation from Android Chrome and iPhone Safari using the existing myWATT artwork.
 
 ## October 2026 tariff refresh
 
@@ -59,7 +65,7 @@ Repository: https://github.com/Flowtron22/myWATT
 
 ## Current release
 
-myWATT??? is an educational household electricity planning sandbox by Ureka Games for Peninsular Malaysia. It estimates monthly energy use and the current charge using the RP4 domestic tariff model, October 2026 AFA input, and applicable protection rules.
+myWATT??? is an educational household electricity planning sandbox by Ureka Games for Peninsular Malaysia. It estimates monthly energy use and the current charge using the RP4 domestic tariff model, December 2026 AFA input, and applicable protection rules.
 
 - The header uses the dedicated circular myWATT artwork as its brand mark.
 - The simulation scene reserves enough height for the complete live-billing card and its controls.
